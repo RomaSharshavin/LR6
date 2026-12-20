@@ -9,7 +9,7 @@
 Рисунок 1 – Имеющийся аккаунт на GitHub
 
 1.2. Сделать Fork репозитория
-[https://screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA2.png](https://github.com/RomaSharshavin/LR6/blob/report/screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA2.png)
+[https://screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA2.png]
 Рисунок 2 – Настройки Fork
 
 [https://screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA3.png](https://github.com/RomaSharshavin/LR6/blob/report/screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA3.png)

@@ -98,9 +98,13 @@ git reset --hard 86253ede3e8d7dbf7b76a14e7f286ced03788ce7
 git push -f
 ```
 
-### 2.7. Создать ветку для отчёта
-Создана ветка `report` для размещения отчёта:
+![Рисунок 15 – Результат после отката](https://raw.githubusercontent.com/RomaSharshavin/LR6/report/screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA15.png)
 
-```bash
-git checkout -b report
-```
+*Рисунок 15 – Результат после отката*
+
+### 2.7. Создать ветку для отчёта
+Ветка `report` создана через интерфейс GitHub.
+
+![Рисунок 16 – Создание ветки с отчетом через интерфейс](https://raw.githubusercontent.com/RomaSharshavin/LR6/report/screenshots/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA16.png)
+
+*Рисунок 16 – Создание ветки с отчетом через интерфейс*
